@@ -1,0 +1,1 @@
+Designed specifically for my shower drain, it helps stopping cockroaches and other things from coming out and going in.

@@ -1,5 +1,5 @@
-module_length = 5.6;
-module_width = 5;
+module_length = 5.8;
+module_width = 5.2;
 module_height = 1.5;
 base_thickness = 0.2;
 wall_thickness = 0.2;
