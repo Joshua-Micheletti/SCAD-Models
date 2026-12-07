@@ -1,0 +1,2 @@
+Spacer between the bookshelf and the wall.
+It's essentially the design of the cable_organizer, but with the ability to define a thickness that doesn't depend solely on the cable thickness, so that it can match the distance between the bookshelf and the wall.
